@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museu Virtual de Consoles - Linha do Tempo</title>
+    
+    <link rel="stylesheet" href="styles.css"> 
+
+</head>
+<body>
+
+    <header class="apresentacao">
+        <h1>O Legado dos Consoles</h1>
+        <p>
+            Reviva a história onde o futuro do entretenimento se encontrou com o presente. Cada console é um portal para memórias inesquecíveis.
+        </p>
+    </header>
+
+    <nav class="timeline-filters">
+        <button onclick="filterTimeline('all')" class="filter-button active">Todas as Gerações</button>
+        <button onclick="filterTimeline('1ª Geração')" class="filter-button">1ª Geração</button>
+        <button onclick="filterTimeline('2ª Geração')" class="filter-button">2ª Geração</button>
+        <button onclick="filterTimeline('3ª Geração')" class="filter-button">3ª Geração</button>
+        <button onclick="filterTimeline('4ª Geração')" class="filter-button">4ª Geração</button>
+        <button onclick="filterTimeline('5ª Geração')" class="filter-button">5ª Geração</button>
+        <button onclick="filterTimeline('6ª Geração')" class="filter-button">6ª Geração</button>
+        <button onclick="filterTimeline('7ª Geração')" class="filter-button">7ª Geração</button>
+        <button onclick="filterTimeline('8ª Geração')" class="filter-button">8ª Geração</button>
+        <button onclick="filterTimeline('9ª Geração')" class="filter-button">9ª Geração</button>
+    </nav>
+    
+    <div class="timeline">
+
+        <h2 class="timeline-titulo">🕹️ 1ª Geração (1972 – 1978)</h2>
+        <div class="timeline-item" data-year="1972" title="O 'Pai' dos consoles.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="magnavox-odyssey">
+                    <h3>Magnavox Odyssey</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Magnavox-Odyssey-Console-Set.png/2560px-Magnavox-Odyssey-Console-Set.png" alt="Magnavox Odyssey">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Pong</li>
+                            <li>Table Tennis</li>
+                            <li>Basketball</li>
+                            <li>Simon Says</li>
+                            <li>Roulette</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="1975" title="Popularização dos gráficos.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="atari-pong">
+                    <h3>Atari Pong</h3>
+                    <img src="https://th.bing.com/th/id/R.8387ac50b2283ef02783593c3f7151a7?rik=hmAn8SWfhODUWg&pid=ImgRaw&r=0" alt="Atari Pong">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Pong</li>
+                            <li>Super Pong</li>
+                            <li>Video Pong</li>
+                            <li>Double Pong</li>
+                            <li>Quadrapong</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <h2 class="timeline-titulo">🚀 2ª Geração (1976 – 1982) </h2>
+
+        <div class="timeline-item" data-year="1977" title="Cartuchos trocáveis.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="atari-2600">
+                    <h3>Atari 2600</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Atari-2600-Wood-4Sw-Set.png/2560px-Atari-2600-Wood-4Sw-Set.png" alt="Atari 2600">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Pac-Man</li>
+                            <li>Space Invaders</li>
+                            <li>Pitfall!</li>
+                            <li>River Raid</li>
+                            <li>Asteroids</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="1982" title="Arcades em casa.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="colecovision">
+                    <h3>ColecoVision</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/ColecoVision-wController-L.png/2560px-ColecoVision-wController-L.png" alt="ColecoVision">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Donkey Kong</li>
+                            <li>Zaxxon</li>
+                            <li>Lady Bug</li>
+                            <li>Smurf: Rescue in Gargamel's Castle</li>
+                            <li>BurgerTime</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+        
+        <h2 class="timeline-titulo">🌟 3ª Geração (1983 – 1990)</h2>
+
+        <div class="timeline-item" data-year="1985" title="Mascotes icônicos.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="nes">
+                    <h3>NES (Nintendinho)</h3>
+                    <img src="https://th.bing.com/th/id/R.1acab092cee311129fc06b5be338ca8f?rik=pBZx1F97MO%2be0w&riu=http%3a%2f%2fpluspng.com%2fimg-png%2fnes-png-nintendo-entertainment-system-console-png-3300.png&ehk=urNqJ5WBk1nN%2f%2f97Fgq1O1emDWr5D0zgfHrmiczTJU4%3d&risl=1&pid=ImgRaw&r=0" alt="NES (Nintendinho)">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Super Mario Bros.</li>
+                            <li>The Legend of Zelda</li>
+                            <li>Metroid</li>
+                            <li>Final Fantasy</li>
+                            <li>Contra</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="1986" title="Popularização de RPGs.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="master-system">
+                    <h3>Master System</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sega-Master-System-Set.png/2560px-Sega-Master-System-Set.png" alt="Master System">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Alex Kidd in Miracle World</li>
+                            <li>Phantasy Star</li>
+                            <li>Wonder Boy III: The Dragon's Trap</li>
+                            <li>Castle of Illusion Starring Mickey Mouse</li>
+                            <li>Sonic the Hedgehog</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <h2 class="timeline-titulo">💥 4ª Geração (1987 – 1996)</h2>
+
+        <div class="timeline-item" data-year="1989" title="Guerra dos 16-bits.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="mega-drive">
+                    <h3>Mega Drive</h3>
+                    <img src="https://th.bing.com/th/id/R.567e27ddf1e77c2b035c802dbd70507e?rik=J%2bpyBBly8GZD6w&pid=ImgRaw&r=0" alt="Mega Drive">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Sonic the Hedgehog 2</li>
+                            <li>Streets of Rage 2</li>
+                            <li>Gunstar Heroes</li>
+                            <li>Castlevania: Bloodlines</li>
+                            <li>Mortal Kombat II</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="1991" title="Gráficos aprimorados.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="super-nintendo">
+                    <h3>Super Nintendo</h3>
+                    <img src="https://www.denofgeek.com/wp-content/uploads/2021/05/SNES.png?fit=3700%2C1800" alt="Super Nintendo">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Super Mario World</li>
+                            <li>The Legend of Zelda: A Link to the Past</li>
+                            <li>Street Fighter II Turbo</li>
+                            <li>Donkey Kong Country</li>
+                            <li>Mario Kart</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <h2 class="timeline-titulo">💿 5ª Geração (1993 – 1999)</h2>
+
+        <div class="timeline-item" data-year="1995" title="Revolução do CD-ROM.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="ps1">
+                    <h3>PlayStation 1</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/PSX-Console-wController.png/1024px-PSX-Console-wController.png">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Metal Gear Solid</li>
+                            <li>Resident Evil 2</li>
+                            <li>Tekken 3</li>
+                            <li>Crash Bandicoot 3: Warped</li>
+                            <li>Silent Hill</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="1996" title="Jogos cinematográficos.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="nintendo-64">
+                    <h3>Nintendo 64</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/N64-Console-Set.png" alt="Nintendo 64">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>The Legend of Zelda: Ocarina of Time</li>
+                            <li>Super Mario 64</li>
+                            <li>Mario Kart 64</li>
+                            <li>Super Smash Bros.</li>
+                            <li>Banjo-Kazooie</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+        
+        <h2 class="timeline-titulo">🌐 6ª Geração (1998 – 2006)</h2>
+
+        <div class="timeline-item" data-year="2000" title="O mais vendido da história.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="ps2">
+                    <h3>PlayStation 2</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/PS2-Slim-Console-Set.png" alt="PlayStation 2">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Grand Theft Auto: San Andreas</li>
+                            <li>God of War</li>
+                            <li>Resident Evil 4</li>
+                            <li>Shadow of the Colossus</li>
+                            <li>Devil May Cry</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="2001" title="Consolidação do online.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="gamecube">
+                    <h3>GameCube</h3>
+                    <img src="https://www.pngkey.com/png/full/229-2293834_gamecube-png.png" alt="GameCube">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>The Legend of Zelda: The Wind Waker</li>
+                            <li>Metroid Prime</li>
+                            <li>Super Smash Bros. Melee</li>
+                            <li>Resident Evil 4</li>
+                            <li>Animal Crossing</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <h2 class="timeline-titulo">🔗 7ª Geração (2004 – 2013) </h2>
+
+        <div class="timeline-item" data-year="2006" title="Era High Definition.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="ps3">
+                    <h3>PlayStation 3</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/PS3-slim-console.png/2560px-PS3-slim-console.png" alt="PlayStation 3">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>The Last of Us</li>
+                            <li>Grand Theft Auto V</li>
+                            <li>Uncharted 2: Among Thieves</li>
+                            <li>Red Dead Redemption</li>
+                            <li>God of War III</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="2005" title="Tecnologias de movimento.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="xbox-360">
+                    <h3>Xbox 360</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Xbox-360-Pro-wController.png/1370px-Xbox-360-Pro-wController.png" alt="Xbox 360">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Halo 3</li>
+                            <li>Gears of War</li>
+                            <li>Fallout 3</li>
+                            <li>Call of Duty 4: Modern Warfare</li>
+                            <li>Skyrim</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+        
+        <h2 class="timeline-titulo">📈 8ª Geração (2011 – 2020)</h2>
+
+        <div class="timeline-item" data-year="2013" title="Compartilhamento social.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="ps4">
+                    <h3>PlayStation 4</h3>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/PS4-Console-wDS4.png/1280px-PS4-Console-wDS4.png">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>God of War (2018)</li>
+                            <li>The Last of Us Part II</li>
+                            <li>Marvel's Spider-Man</li>
+                            <li>Bloodborne</li>
+                            <li>Red Dead Redemption 2</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="2013" title="Gráficos 4K.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="xbox-one">
+                    <h3>Xbox One</h3>
+                    <img src="https://msftstories.thesourcemediaassets.com/sites/42/2019/04/xboxsemdisco1-5cb629801e3ea-960x608.png" alt="Xbox One">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Halo 5: Guardians</li>
+                            <li>Forza Horizon 4</li>
+                            <li>Cuphead</li>
+                            <li>The Witcher 3: Wild Hunt</li>
+                            <li>Assassin's Creed Valhalla</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <h2 class="timeline-titulo">⚡ 9ª Geração (2020 – Presente)</h2>
+
+        <div class="timeline-item" data-year="2020" title="SSD e Feedback tátil.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="ps5">
+                    <h3>PlayStation 5</h3>
+                    <img src="https://mightyskins.com/cdn/shop/collections/SOPS5CMB_1200x1200.png?v=1635773881?product-images=xs" alt="PlayStation 5">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Marvel's Spider-Man 2</li>
+                            <li>Elden Ring</li>
+                            <li>Demon's Souls Remake</li>
+                            <li>God of War Ragnarok</li>
+                            <li>Cyberpunk 2077</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <div class="timeline-item" data-year="2020" title="Ray Tracing.">
+            <a href="#" class="console-link">
+                <div class="timeline-content image-block" data-console-id="xbox-series-x">
+                    <h3>Xbox Series X</h3>
+                    <img src="https://cms-assets.xboxservices.com/assets/68/a0/68a0e50d-0d13-42b1-8498-e55cef8a9133.png?n=642227_Hero-Gallery-0_A2_857x676.png" alt="Xbox Series X">
+                    <div class="game-hover-info">
+                        <h4>Top 5 Jogos:</h4>
+                        <ul>
+                            <li>Halo Infinite</li>
+                            <li>Forza Horizon 5</li>
+                            <li>Starfield</li>
+                            <li>Gears 5</li>
+                            <li>Resident Evil Village</li>
+                        </ul>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <section id="console-detail-page" class="detail-page" style="display:none;">
+        <div class="detail-container">
+            <button id="back-button" class="back-button" onclick="showTimeline()">← Voltar à Linha do Tempo</button>
+
+            <div class="detail-header-content">
+                <h1 id="detail-title">Nome do Console</h1>
+                <p id="detail-subtitle">Informações básicas e legado.</p>
+            </div>
+
+            <div id="detail-content" class="detail-content"></div>
+        </div>
+    </section>
+    <script src="script.js"></script> 
+
+</body>
+</html>

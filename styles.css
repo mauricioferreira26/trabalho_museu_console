@@ -1,0 +1,517 @@
+/*
+ * ----------------------------------------------------
+ * MUSEU VIRTUAL DE CONSOLES - CSS COMPLETO
+ * ----------------------------------------------------
+ *
+ * Inclui:
+ * 1. Estilos da Linha do Tempo (com variáveis e responsividade).
+ * 2. Estilos para a Barra de Filtros.
+ * 3. Estilos da Página de Detalhes do Console (Modo SPA) - AJUSTADO.
+ */
+
+/*
+ * CONFIGURAÇÕES GLOBAIS E VARIÁVEIS CSS
+ */
+:root {
+    --color-primary: #0070D1; /* Azul principal (Marca, Ano, Títulos) */
+    --color-secondary: #003366; /* Azul escuro do gradiente */
+    --color-background: #f0f3f8; /* Fundo claro */
+    --color-text-dark: #1f1f1f; 
+    --color-line: #ccc; /* Cor da linha lateral */
+    --color-card-dark: #333; /* Fundo dos cards de texto */
+    --color-card-image: #222; /* Fundo dos cards de imagem */
+    --color-highlight: #ffaa00; /* Laranja/Amarelo para destaque ativo e botões */
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+/*
+ * ESTILOS DO CABEÇALHO PRINCIPAL
+ */
+.apresentacao {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%); 
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin-bottom: 30px; 
+    position: relative; 
+}
+
+.apresentacao h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.apresentacao p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/*
+ * BARRA DE FILTROS
+ */
+.timeline-filters {
+    max-width: 1100px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.timeline-filters button {
+    background-color: white;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.2s, color 0.2s, transform 0.1s;
+}
+
+.timeline-filters button:hover,
+.timeline-filters button:focus,
+.timeline-filters button.active {
+    background-color: var(--color-primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/*
+ * ESTILOS DA LINHA DO TEMPO PRINCIPAL
+ */
+.timeline {
+    position: relative;
+    max-width: 1100px;
+    margin: 30px auto 50px auto; 
+    padding: 0 20px 0 120px; 
+}
+
+/* LINHA LATERAL ESQUERDA */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 80px; 
+    width: 4px;
+    background-color: var(--color-line);
+    z-index: 1;
+}
+
+/* ITENS DA TIMELINE */
+.timeline-item {
+    position: relative;
+    width: 50%; 
+    margin-bottom: 80px;
+    transition: transform 0.3s ease;
+}
+
+.console-link {
+    text-decoration: none; 
+    color: inherit; 
+    display: block; 
+    outline: none; 
+}
+
+.timeline-item:hover {
+    transform: scale(1.02);
+    z-index: 20;
+}
+
+/* Destaque para o item ativo na viewport (via Intersection Observer) */
+.timeline-item.active::before {
+    background-color: var(--color-highlight); 
+    box-shadow: 0 0 10px rgba(255,170,0,0.8);
+}
+
+/* Posicionamento dos itens em duas colunas */
+.timeline-item:nth-child(odd) {
+    float: left;
+    clear: left;
+    padding-right: 50px;
+    padding-left: 10px; 
+}
+
+.timeline-item:nth-child(even) {
+    float: right;
+    clear: right;
+    padding-left: 50px;
+    padding-right: 10px; 
+}
+
+/* MARCADOR DE ANO - ESTILO VISUAL */
+.timeline-item::before {
+    content: attr(data-year); 
+    position: absolute;
+    top: 15px;
+    
+    width: 90px;
+    height: 30px;
+    
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 10;
+    transition: background-color 0.3s, box-shadow 0.3s; 
+}
+
+/* POSICIONAMENTO DO ANO */
+.timeline-item:nth-child(odd)::before {
+    left: -120px; 
+    right: auto;
+}
+
+.timeline-item:nth-child(even)::before {
+    left: auto;
+    right: -120px; 
+}
+
+.timeline-item::after { 
+    content: none;
+}
+
+
+/* CONTEÚDO DE TEXTO PADRÃO E BLOCO DE IMAGEM */
+.timeline-content {
+    padding: 25px 35px;
+    background-color: var(--color-card-dark); 
+    color: white;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+.timeline-content.image-block {
+    padding: 15px; 
+    background-color: var(--color-card-image);
+    box-shadow: none; 
+    border: 3px solid var(--color-line);
+    border-radius: 8px;
+    overflow: hidden; 
+    
+    height: 400px; 
+    width: 100%;
+    
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+    justify-content: flex-start; 
+    position: relative;
+    text-align: center;
+    cursor: pointer;
+    outline: 2px dashed transparent; 
+    outline-offset: 4px;
+    transition: outline-color 0.2s;
+}
+
+/* Foco e Hover (Não alterado) */
+.timeline-content.image-block h3 {
+    margin: 0 0 10px 0; 
+    font-size: 1.6rem;
+    color: var(--color-primary); 
+    text-transform: uppercase;
+    z-index: 5; 
+    position: relative; 
+    transition: opacity 0.3s ease;
+}
+
+.timeline-content.image-block img {
+    width: 90%; 
+    height: 70%; 
+    object-fit: contain; 
+    transition: opacity 0.3s ease;
+    display: block;
+    border-radius: 5px; 
+}
+
+.game-hover-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); 
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0; 
+    transform: translateY(20px); 
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+    pointer-events: none; 
+}
+
+.game-hover-info h4 {
+    margin: 0;
+    color: var(--color-primary);
+    font-size: 1.8rem;
+}
+
+/* EFEITO HOVER E FOCUS */
+.timeline-content.image-block:hover img,
+.timeline-content.image-block:focus-within img,
+.timeline-content.image-block:hover h3,
+.timeline-content.image-block:focus-within h3 {
+    opacity: 0; 
+}
+
+.timeline-content.image-block:hover .game-hover-info,
+.timeline-content.image-block:focus-within .game-hover-info {
+    opacity: 1; 
+    transform: translateY(0); 
+    pointer-events: auto; 
+}
+
+/* Títulos das Gerações */
+.timeline-titulo {
+    clear: both;
+    text-align: center;
+    color: var(--color-primary);
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 80px auto 50px auto;
+    position: relative;
+    width: 100%;
+    display: block;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Limpeza de floats geral */
+.timeline::after {
+    content: '';
+    display: table;
+    clear: both;
+}
+
+/*
+ * ----------------------------------------------------
+ * ESTILOS DA PÁGINA DE DETALHES (SPA) - AJUSTADOS
+ * ----------------------------------------------------
+ */
+
+.detail-page {
+    background-color: var(--color-background); 
+    min-height: 100vh;
+    padding-top: 0;
+}
+
+.detail-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    padding-top: 80px; /* Adiciona espaço no topo para o botão de voltar FIXO */
+}
+
+/* NOVO: Estilo para o cabeçalho de detalhes (Nome e Subtítulo) */
+.detail-header-content {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: white; 
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.detail-header-content h1 {
+    font-size: 2.5rem;
+    color: var(--color-primary);
+    margin-bottom: 5px;
+}
+
+.detail-header-content p {
+    font-size: 1.1rem;
+    color: var(--color-text-dark);
+    margin: 0;
+}
+
+/* O conteúdo principal do console (história, ficha técnica) */
+.detail-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    color: var(--color-text-dark);
+}
+
+.detail-content h2 {
+    color: var(--color-primary);
+    border-bottom: 2px solid var(--color-line);
+    padding-bottom: 10px;
+    margin-top: 25px;
+}
+
+.detail-content h2:first-of-type {
+    margin-top: 0;
+}
+
+.detail-content p {
+    line-height: 1.8;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Ficha Técnica (Tabela) */
+.specs-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.specs-table th, .specs-table td {
+    border: 1px solid var(--color-line);
+    padding: 12px;
+    text-align: left;
+    font-size: 1rem;
+}
+
+.specs-table th {
+    background-color: var(--color-background);
+    color: var(--color-text-dark);
+    font-weight: bold;
+    width: 30%;
+}
+
+/* Botão Voltar - Posição Fixa no Topo da Tela */
+.back-button {
+    position: fixed; 
+    top: 20px;
+    left: 20px;
+    background-color: var(--color-highlight);
+    color: var(--color-card-dark);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.1s;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+}
+
+.back-button:hover {
+    background-color: #e69500;
+    transform: scale(1.05);
+}
+
+/* Imagem Grande de Destaque */
+.detail-image {
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 20px auto 40px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    object-fit: contain;
+}
+
+/*
+ * RESPONSIVO (CELULAR) - AJUSTES PARA NOVA ESTRUTURA
+ */
+@media screen and (max-width: 768px) {
+    
+    .apresentacao h1 { font-size: 2rem; }
+    /* Ajuste de padding do cabeçalho principal */
+    .apresentacao { padding: 80px 20px 60px 20px; } 
+
+    /* Posição do botão voltar no celular */
+    .back-button {
+        top: 15px;
+        left: 15px;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+
+    /* O container de detalhes começa mais abaixo para evitar sobrepor o botão fixo */
+    .detail-container {
+        padding-top: 70px; 
+    }
+
+    .detail-header-content h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Linha do tempo na vertical */
+    .timeline { padding: 0 10px 0 60px; }
+    .timeline::before {
+        left: 20px;
+    }
+
+    /* Todos os itens voltam a 100% da largura na tela pequena */
+    .timeline-item:nth-child(odd),
+    .timeline-item:nth-child(even) {
+        width: 100%;
+        float: none;
+        padding-left: 0; 
+        padding-right: 0;
+    }
+    
+    /* Posição do ano no celular */
+    .timeline-item::before {
+        left: -40px; 
+        right: auto;
+        top: 25px;
+        font-size: 0.9rem;
+        width: 60px;
+        line-height: 25px;
+        height: 25px;
+    }
+    
+    .timeline-titulo {
+        font-size: 1.8rem;
+    }
+    
+    .timeline-filters button {
+        display: block;
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    /* Detalhes no celular: Tabela vertical */
+    .specs-table th, .specs-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .specs-table th {
+        background-color: var(--color-primary);
+        color: white;
+        margin-top: 5px;
+    }
+    .specs-table tr {
+        display: block;
+        margin-bottom: 15px;
+        border: 2px solid var(--color-line);
+        border-radius: 5px;
+    }
+    .specs-table {
+        border: none;
+    }
+}
